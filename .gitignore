@@ -1,0 +1,16 @@
+test_sensor
+
+# Keil output
+*.o
+*.d
+*.axf
+*.hex
+*.map
+*.lst
+*.htm
+*.lnp
+*.crf
+*.dep
+*.uvgui.*
+Objects/
+Listings/
